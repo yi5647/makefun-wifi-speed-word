@@ -6,6 +6,8 @@ eight words (whole entry at most 180 characters) to
 lapping the download twice makes the slowness visible.
 Revised: "lapped ... twice" is funnier than "beat" because
 even the symbol of waiting is now faster than the connection.
+Checked after running it: one word plus an eight-word note,
+57 characters in all, inside the 180 cap.
 """
 import os
 
